@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teoría de la Conducción - Movilidad Segura y Sostenible</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #34495e;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        nav ul li {
+            margin: 0.5rem 1rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #3498db;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        section h2 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        section h3 {
+            color: #34495e;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        section p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        section ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+
+        .important {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+
+        .warning {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+
+        .taller {
+            background: #e7f3ff;
+            border: 2px solid #3498db;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 8px;
+        }
+
+        .taller h3 {
+            color: #2980b9;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav ul li {
+                margin: 0.3rem 0;
+            }
+
+            section {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🚗 Teoría de la Conducción</h1>
+        <p>Movilidad Segura y Sostenible</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#movilidad">Movilidad Segura</a></li>
+            <li><a href="#etica">Ética y Prevención</a></li>
+            <li><a href="#senalizacion">Señalización</a></li>
+            <li><a href="#protocolo-pas">Protocolo PAS</a></li>
+            <li><a href="#normas">Normas de Tránsito</a></li>
+            <li><a href="#mecanica">Mecánica Básica</a></li>
+            <li><a href="#tecnicas">Técnicas de Conducción</a></li>
+            <li><a href="#vision-cero">Visión Cero</a></li>
+            <li><a href="#sensible-vial">Sensible Vial</a></li>
+            <li><a href="#accidentalidad">Accidentalidad</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Sección 1: Movilidad Segura y Sostenible -->
+        <section id="movilidad">
+            <h2>🌱 Movilidad Segura y Sostenible</h2>
+            <p>La movilidad segura y sostenible es un concepto integral que busca garantizar el desplazamiento de personas y bienes minimizando los riesgos de accidentes y reduciendo el impacto ambiental.</p>
+            
+            <h3>Principios Fundamentales:</h3>
+            <ul>
+                <li><strong>Seguridad vial:</strong> Priorizar la vida humana sobre la velocidad</li>
+                <li><strong>Sostenibilidad ambiental:</strong> Reducir emisiones contaminantes</li>
+                <li><strong>Inclusividad:</strong> Garantizar acceso a todos los ciudadanos</li>
+                <li><strong>Eficiencia:</strong> Optimizar el uso de recursos y tiempo</li>
+            </ul>
+
+            <div class="important">
+                <strong>Objetivo:</strong> Lograr un sistema de transporte que sea seguro, eficiente, accesible y respetuoso con el medio ambiente.
+            </div>
+
+            <h3>Modalidades de Transporte Sostenible:</h3>
+            <ul>
+                <li>Transporte público eléctrico o de bajas emisiones</li>
+                <li>Bicicletas y movilidad activa</li>
+                <li>Vehículos eléctricos e híbridos</li>
+                <li>Caminata como medio de transporte</li>
+                <li>Carsharing y ridesharing</li>
+            </ul>
+        </section>
+
+        <!-- Sección 2: Ética y Prevención de Conflictos -->
+        <section id="etica">
+            <h2>🤝 Ética y Prevención de Conflictos</h2>
+            <p>La conducción ética implica actuar con responsabilidad, respeto y consideración hacia todos los usuarios de la vía, anticipando situaciones de riesgo y evitando conflictos.</p>
+
+            <h3>Valores del Conductor Ético:</h3>
+            <ul>
+                <li><strong>Respeto:</strong> Hacia peatones, ciclistas y otros conductores</li>
+                <li><strong>Paciencia:</strong> Mantener la calma en situaciones de tráfico</li>
+                <li><strong>Responsabilidad:</strong> Asumir las consecuencias de nuestras acciones</li>
+                <li><strong>Solidaridad:</strong> Ayudar a quienes lo necesitan en la vía</li>
+                <li><strong>Honestidad:</strong> Cumplir las normas incluso sin supervisión</li>
+            </ul>
+
+            <h3>Técnicas de Prevención de Conflictos:</h3>
+            <ul>
+                <li>Mantener distancia de seguridad adecuada</li>
+                <li>Usar las señales de comunicación correctamente</li>
+                <li>Ceder el paso cuando corresponda</li>
+                <li>Evitar maniobras bruscas o impredecibles</li>
+                <li>No conducir bajo efectos de alcohol, drogas o fatiga</li>
+            </ul>
+
+            <div class="warning">
+                <strong>Conducción agresiva:</strong> Es una de las principales causas de accidentes. Incluye excesos de velocidad, cambios frecuentes de carril, no ceder el paso y gestos hostiles.
+            </div>
+        </section>
+
+        <!-- Sección 3: Señalización e Infraestructura Vial -->
+        <section id="senalizacion">
+            <h2>🚦 Señalización e Infraestructura Vial</h2>
+            <p>La señalización vial es el sistema de comunicación entre la autoridad y los usuarios de la vía, proporcionando información esencial para la seguridad y fluidez del tráfico.</p>
+
+            <h3>Tipos de Señales:</h3>
+            
+            <h4>Señales Reglamentarias (Forma circular):</h4>
+            <ul>
+                <li><strong>Prohibición:</strong> Fondo blanco, borde rojo (ej: prohibido girar, prohibido estacionar)</li>
+                <li><strong>Obligación:</strong> Fondo azul, símbolo blanco (ej: dirección obligatoria)</li>
+            </ul>
+
+            <h4>Señales de Advertencia (Forma de diamante/triángulo):</h4>
+            <ul>
+                <li>Advierten sobre peligros ahead (curvas, cruces, pendientes)</li>
+                <li>Fondo amarillo con símbolos negros</li>
+            </ul>
+
+            <h4>Señales Informativas (Forma rectangular):</h4>
+            <ul>
+                <li>Proporcionan información sobre destinos, distancias y servicios</li>
+                <li>Colores varían según el tipo de vía (verde para autopistas, azul para servicios)</li>
+            </ul>
+
+            <h3>Elementos de Infraestructura Vial:</h3>
+            <ul>
+                <li><strong>Marcas viales:</strong> Líneas continuas, discontinuas, cebras</li>
+                <li><strong>Semáforos:</strong> Controlan el flujo vehicular y peatonal</li>
+                <li><strong>Reductores de velocidad:</strong> Lombomos, pasos elevados</li>
+                <li><strong>Barreras de protección:</strong> Defensas metálicas, barreras de concreto</li>
+                <li><strong>Iluminación vial:</strong> Fundamental para la visibilidad nocturna</li>
+            </ul>
+
+            <div class="highlight">
+                <strong>Importante:</strong> El desconocimiento de la señalización no exime de su cumplimiento. Todos los conductores deben conocer y respetar las señales viales.
+            </div>
+        </section>
+
+        <!-- Sección 4: Protocolo PAS -->
+        <section id="protocolo-pas">
+            <h2>🆘 Protocolo PAS (Proteger, Alertar, Socorrer)</h2>
+            <p>El protocolo PAS es la secuencia de acciones que debe seguir cualquier persona que presencie un accidente de tránsito para brindar ayuda efectiva y segura.</p>
+
+            <h3>P - PROTEGER:</h3>
+            <ul>
+                <li>Asegurar la zona del accidente para evitar más víctimas</li>
+                <li>Estacionar el vehículo en lugar seguro, fuera de la calzada</li>
+                <li>Encender las luces de emergencia</li>
+                <li>Colocar triángulos reflectantes a distancia adecuada (mínimo 50 metros)</li>
+                <li>No mover a los heridos salvo peligro inminente (incendio, explosión)</li>
+                <li>Cortar el contacto de los vehículos accidentados</li>
+            </ul>
+
+            <h3>A - ALERTAR:</h3>
+            <ul>
+                <li>Llamar inmediatamente a los servicios de emergencia</li>
+                <li>Números de emergencia: 911 (varía según país)</li>
+                <li>Proporcionar información clara: ubicación exacta, número de víctimas, estado aparente</li>
+                <li>Mantener la calma y seguir instrucciones del operador</li>
+            </ul>
+
+            <h3>S - SOCORRER:</h3>
+            <ul>
+                <li>Brindar primeros auxilios básicos si se tiene conocimiento</li>
+                <li>No dar alimentos ni bebidas a los heridos</li>
+                <li>Mantener abrigadas a las víctimas</li>
+                <li>Hablar tranquilamente con los conscientes</li>
+                <li>No retirar cascos de motociclistas</li>
+                <li>Controlar hemorragias con presión directa</li>
+            </ul>
+
+            <div class="important">
+                <strong>Regla de oro:</strong> Nunca pongas en riesgo tu propia seguridad al intentar ayudar. Una víctima más no ayuda a nadie.
+            </div>
+        </section>
+
+        <!-- Sección 5: Normas de Tránsito -->
+        <section id="normas">
+            <h2>📋 Normas de Tránsito</h2>
+            <p>Las normas de tránsito son el conjunto de reglas establecidas para ordenar y controlar la circulación de vehículos, peatones y animales en las vías públicas.</p>
+
+            <h3>Normas Fundamentales:</h3>
+            <ul>
+                <li><strong>Límites de velocidad:</strong> Respetar según el tipo de vía y condiciones</li>
+                <li><strong>Derecho de vía:</strong> Conocer quién tiene prioridad en cada situación</li>
+                <li><strong>Distancia de seguimiento:</strong> Mantener espacio seguro con el vehículo delantero</li>
+                <li><strong>Uso de cinturón:</strong> Obligatorio para todos los ocupantes</li>
+                <li><strong>Sistemas de retención infantil:</strong> Requeridos para niños según edad y peso</li>
+            </ul>
+
+            <h3>Prohibiciones Importantes:</h3>
+            <ul>
+                <li>Conducir bajo influencia de alcohol o drogas</li>
+                <li>Usar teléfono móvil mientras se conduce (sin manos libres)</li>
+                <li>Exceder los límites de velocidad establecidos</li>
+                <li>Realizar adelantamientos en lugares prohibidos</li>
+                <li>Estacionar en lugares no autorizados</li>
+                <li>Ignorar semáforos en rojo o señales de alto</li>
+            </ul>
+
+            <h3>Sanciones por Incumplimiento:</h3>
+            <ul>
+                <li>Multas económicas</li>
+                <li>Pérdida de puntos en la licencia</li>
+                <li>Suspensión o cancelación de licencia</li>
+                <li>Responsabilidad penal en casos graves</li>
+            </ul>
+
+            <div class="warning">
+                <strong>Alcohol y conducción:</strong> La tasa máxima permitida varía por país, pero idealmente debe ser CERO. El alcohol reduce reflejos, coordinación y capacidad de juicio.
+            </div>
+        </section>
+
+        <!-- Sección 6: Mecánica Básica (Vehículo I) -->
+        <section id="mecanica">
+            <h2>🔧 Mecánica Básica (Vehículo I)</h2>
+            <p>Conocer los aspectos básicos de mecánica automotriz permite al conductor realizar mantenimiento preventivo, identificar problemas tempranos y actuar adecuadamente ante fallas.</p>
+
+            <h3>Componentes Principales:</h3>
+            
+            <h4>Motor:</h4>
+            <ul>
+                <li>Corazón del vehículo, convierte energía en movimiento</li>
+                <li>Tipos: combustión interna, eléctrico, híbrido</li>
+                <li>Requiere mantenimiento regular (aceite, filtros, bujías)</li>
+            </ul>
+
+            <h4>Sistema de Transmisión:</h4>
+            <ul>
+                <li>Transfiere potencia del motor a las ruedas</li>
+                <li>Tipos: manual, automática, CVT</li>
+                <li>Incluye embrague, caja de cambios, diferencial</li>
+            </ul>
+
+            <h4>Sistema de Frenos:</h4>
+            <ul>
+                <li>Permite detener o reducir la velocidad del vehículo</li>
+                <li>Tipos: disco, tambor, ABS</li>
+                <li>Requiere revisión periódica de pastillas y líquido</li>
+            </ul>
+
+            <h4>Sistema de Dirección:</h4>
+            <ul>
+                <li>Controla la trayectoria del vehículo</li>
+                <li>Tipos: mecánica, hidráulica, eléctrica</li>
+            </ul>
+
+            <h4>Sistema de Suspensión:</h4>
+            <ul>
+                <li>Absorbe irregularidades del terreno</li>
+                <li>Componentes: amortiguadores, resortes, barras estabilizadoras</li>
+            </ul>
+
+            <h3>Checklist de Mantenimiento Básico:</h3>
+            <ul>
+                <li>✓ Nivel de aceite del motor</li>
+                <li>✓ Nivel de líquido refrigerante</li>
+                <li>✓ Nivel de líquido de frenos</li>
+                <li>✓ Presión y estado de neumáticos</li>
+                <li>✓ Funcionamiento de luces</li>
+                <li>✓ Estado de limpiaparabrisas</li>
+                <li>✓ Nivel de líquido de dirección</li>
+                <li>✓ Carga de batería</li>
+            </ul>
+
+            <div class="highlight">
+                <strong>Consejo:</strong> Realizar revisiones periódicas según el manual del fabricante previene fallas costosas y mejora la seguridad.
+            </div>
+        </section>
+
+        <!-- Sección 7: Técnicas de Conducción (Vehículo II) -->
+        <section id="tecnicas">
+            <h2>🎯 Técnicas de Conducción (Vehículo II)</h2>
+            <p>Las técnicas de conducción adecuada mejoran la seguridad, reducen el consumo de combustible y prolongan la vida útil del vehículo.</p>
+
+            <h3>Conducción Defensiva:</h3>
+            <ul>
+                <li>Mantener atención constante al entorno</li>
+                <li>Anticipar acciones de otros conductores</li>
+                <li>Mantener distancia de seguridad (regla de los 3 segundos)</li>
+                <li>Escannear constantemente espejos y puntos ciegos</li>
+                <li>Adaptar velocidad a condiciones del camino y clima</li>
+            </ul>
+
+            <h3>Conducción Eficiente (Eco-driving):</h3>
+            <ul>
+                <li>Acelerar y frenar suavemente</li>
+                <li>Mantener velocidad constante cuando sea posible</li>
+                <li>Usar marchas apropiadas (en vehículos manuales)</li>
+                <li>Apagar el motor en paradas prolongadas</li>
+                <li>Planificar rutas para evitar tráfico innecesario</li>
+                <li>Mantenimiento adecuado del vehículo</li>
+            </ul>
+
+            <h3>Técnicas Específicas:</h3>
+            
+            <h4>Conducción en Ciudad:</h4>
+            <ul>
+                <li>Estar atento a peatones y ciclistas</li>
+                <li>Respetar zonas escolares y hospitalarias</li>
+                <li>Usar direccionales con anticipación</li>
+                <li>Mantenerse en carril correcto</li>
+            </ul>
+
+            <h4>Conducción en Carretera:</h4>
+            <ul>
+                <li>Mantener velocidad constante y apropiada</li>
+                <li>Usar carril derecho excepto para adelantar</li>
+                <li>Tomar descansos cada 2 horas</li>
+                <li>Prever curvas y pendientes</li>
+            </ul>
+
+            <h4>Conducción Nocturna:</h4>
+            <ul>
+                <li>Reducir velocidad por menor visibilidad</li>
+                <li>Usar luces appropriately (bajas/altas)</li>
+                <li>Aumentar distancia de seguimiento</li>
+                <li>Estar atento a animales en la vía</li>
+            </ul>
+
+            <h4>Conducción en Lluvia:</h4>
+            <ul>
+                <li>Reducir velocidad significativamente</li>
+                <li>Aumentar distancia de frenado</li>
+                <li>Evitar aquaplaning (no frenar bruscamente)</li>
+                <li>Usar luces bajas</li>
+                <li>Evitar charcos profundos</li>
+            </ul>
+
+            <div class="important">
+                <strong>Regla de los 3 segundos:</strong> Para mantener distancia segura, cuenta 3 segundos entre tu vehículo y el que va adelante. En condiciones adversas, aumenta a 4-5 segundos.
+            </div>
+        </section>
+
+        <!-- Sección 8: Visión Cero (Taller) -->
+        <section id="vision-cero">
+            <h2>👁️ Visión Cero (Taller)</h2>
+            <div class="taller">
+                <h3>¿Qué es Visión Cero?</h3>
+                <p>Visión Cero es una estrategia innovadora de seguridad vial que busca eliminar TODAS las muertes y lesiones graves en el sistema de transporte. Se originó en Suecia en 1997 y ha sido adoptada por numerosas ciudades mundialmente.</p>
+
+                <h3>Principios Fundamentales:</h3>
+                <ul>
+                    <li><strong>La vida humana es prioritaria:</strong> Ningún objetivo de movilidad justifica poner en riesgo vidas</li>
+                    <li><strong>Los humanos cometemos errores:</strong> El sistema debe ser tolerante a fallos humanos</li>
+                    <li><strong>Responsabilidad compartida:</strong> Gobiernos, diseñadores, fabricantes y usuarios comparten responsabilidad</li>
+                    <li><strong>Enfoque sistémico:</strong> Mejorar todo el sistema, no solo comportamientos individuales</li>
+                </ul>
+
+                <h3>Pilares de Implementación:</h3>
+                <ol>
+                    <li><strong>Diseño de infraestructura segura:</strong> Vías que perdonen errores</li>
+                    <li><strong>Gestión de velocidad:</strong> Límites apropiados según tipo de vía</li>
+                    <li><strong>Vehículos seguros:</strong> Tecnología que proteja a ocupantes y vulnerables</li>
+                    <li><strong>Educación y cultura:</strong> Cambio de mentalidad social</li>
+                    <li><strong>Respuesta post-accidente:</strong> Atención médica rápida y efectiva</li>
+                </ol>
+
+                <h3>Actividades del Taller:</h3>
+                <ul>
+                    <li>Análisis de casos reales de accidentes</li>
+                    <li>Identificación de puntos críticos en la ciudad</li>
+                    <li>Propuestas de mejora de infraestructura</li>
+                    <li>Discusión sobre responsabilidades compartidas</li>
+                    <li>Desarrollo de campañas de concientización</li>
+                </ul>
+
+                <div class="important">
+                    <strong>Lema de Visión Cero:</strong> "Ninguna muerte o lesión grave en el tránsito es aceptable"
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 9: Sensible Vial (Taller) -->
+        <section id="sensible-vial">
+            <h2>❤️ Sensible Vial (Taller)</h2>
+            <div class="taller">
+                <h3>¿Qué es Sensibilización Vial?</h3>
+                <p>La sensibilización vial busca desarrollar empatía y conciencia sobre el impacto humano de los accidentes de tránsito, transformando estadísticas en historias reales que motiven cambios de comportamiento.</p>
+
+                <h3>Objetivos del Taller:</h3>
+                <ul>
+                    <li>Comprender el impacto emocional y social de los accidentes</li>
+                    <li>Desarrollar empatía hacia todas las víctimas viales</li>
+                    <li>Reflexionar sobre nuestra responsabilidad como usuarios de la vía</li>
+                    <li>Promover cambios de actitud y comportamiento</li>
+                    <li>Fomentar una cultura de cuidado mutuo</li>
+                </ul>
+
+                <h3>Actividades Experienciales:</h3>
+                <ul>
+                    <li><strong>Testimonios reales:</strong> Escuchar historias de víctimas y familiares</li>
+                    <li><strong>Ejercicios de empatía:</strong> Simular limitaciones físicas temporales</li>
+                    <li><strong>Dinámicas grupales:</strong> Compartir experiencias y reflexiones</li>
+                    <li><strong>Visualización guiada:</strong> Imaginar consecuencias de decisiones al volante</li>
+                    <li><strong>Cartas comprometidas:</strong> Escribir compromisos personales de cambio</li>
+                </ul>
+
+                <h3>Grupos Vulnerables:</h3>
+                <ul>
+                    <li>Peatones (niños, adultos mayores, personas con discapacidad)</li>
+                    <li>Ciclistas</li>
+                    <li>Motociclistas</li>
+                    <li>Usuarios de sillas de ruedas y movilidad reducida</li>
+                </ul>
+
+                <h3>Reflexiones Clave:</h3>
+                <ul>
+                    <li>Detrás de cada estadística hay una familia afectada</li>
+                    <li>Un momento de distracción puede cambiar vidas para siempre</li>
+                    <li>Todos somos peatones en algún momento del día</li>
+                    <li>La prisa nunca justifica poner en riesgo vidas</li>
+                    <li>Cada decisión al volante tiene consecuencias</li>
+                </ul>
+
+                <div class="important">
+                    <strong>Mensaje central:</strong> "La sensibilidad vial nos hace mejores conductores y mejores seres humanos"
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 10: Accidentalidad Vial (Taller) -->
+        <section id="accidentalidad">
+            <h2>📊 Accidentalidad Vial (Taller)</h2>
+            <div class="taller">
+                <h3>Understanding la Accidentalidad Vial</h3>
+                <p>El estudio de la accidentalidad vial permite identificar patrones, causas y factores de riesgo para desarrollar estrategias efectivas de prevención.</p>
+
+                <h3>Estadísticas Globales (OMS):</h3>
+                <ul>
+                    <li>≈1.35 millones de muertes anuales por accidentes de tránsito</li>
+                    <li>Primera causa de muerte en jóvenes de 15-29 años</li>
+                    <li>90% de las muertes ocurren en países de ingresos bajos y medios</li>
+                    <li>Costo económico global: 3-5% del PIB mundial</li>
+                </ul>
+
+                <h3>Principales Causas de Accidentes:</h3>
+                <ol>
+                    <li><strong>Factor humano (70-80%):</strong>
+                        <ul>
+                            <li>Exceso de velocidad</li>
+                            <li>Conducción bajo influencia de alcohol/drogas</li>
+                            <li>Distracciones (teléfono, comer, etc.)</li>
+                            <li>Fatiga y somnolencia</li>
+                            <li>No usar cinturón/casco</li>
+                        </ul>
+                    </li>
+                    <li><strong>Factor vehicular (10-15%):</strong>
+                        <ul>
+                            <li>Fallas mecánicas</li>
+                            <li>Falta de mantenimiento</li>
+                            <li>Sistemas de seguridad deficientes</li>
+                        </ul>
+                    </li>
+                    <li><strong>Factor ambiental (10-15%):</strong>
+                        <ul>
+                            <li>Condiciones climáticas adversas</li>
+                            <li>Estado deficiente de la vía</li>
+                            <li>Señalización insuficiente</li>
+                        </ul>
+                    </li>
+                </ol>
+
+                <h3>Tipos Comunes de Accidentes:</h3>
+                <ul>
+                    <li>Colisión frontal</li>
+                    <li>Colisión lateral</li>
+                    <li>Colisión trasera</li>
+                    <li>Atropello a peatones</li>
+                    <li>Salida de vía</li>
+                    <li>Volcamiento</li>
+                    <li>Accidentes con motociclistas/ciclistas</li>
+                </ul>
+
+                <h3>Actividades del Taller:</h3>
+                <ul>
+                    <li>Análisis de estadísticas locales y nacionales</li>
+                    <li>Estudio de casos específicos</li>
+                    <li>Identificación de factores contribuyentes</li>
+                    <li>Desarrollo de estrategias preventivas</li>
+                    <li>Simulaciones de investigación de accidentes</li>
+                    <li>Propuestas de políticas públicas</li>
+                </ul>
+
+                <h3>Estrategias de Prevención:</h3>
+                <ul>
+                    <li>Educación y formación continua</li>
+                    <li>Fiscalización efectiva</li>
+                    <li>Mejora de infraestructura</li>
+                    <li>Tecnología vehicular avanzada</li>
+                    <li>Campañas de concientización</li>
+                    <li>Atención prehospitalaria eficiente</li>
+                </ul>
+
+                <div class="warning">
+                    <strong>Dato impactante:</strong> Un aumento del 1% en la velocidad promedio genera un 3% más de accidentes con lesiones y un 4% más de accidentes fatales.
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2024 Teoría de la Conducción - Movilidad Segura y Sostenible</p>
+        <p>Recuerda: Tu actitud al volante puede salvar vidas</p>
+        <p>🚗 Conduce con responsabilidad • Respeta las normas • Cuida tu vida y la de los demás</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling para navegación
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                if (targetSection) {
+                    targetSection.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Highlight active section in navigation
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav ul li a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.style.color = 'white';
+                if (link.getAttribute('href') === '#' + current) {
+                    link.style.color = '#3498db';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
